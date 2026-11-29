@@ -80,6 +80,10 @@ The token is hidden while you type or paste it. After the three values are accep
 2. Right-click the **server icon** → **Copy Server ID** (Guild ID).
 3. Right-click the **voice channel** → **Copy Channel ID**.
 
+### Getting your token
+
+[Guide to retrieving your Discord token from the browser (desktop + mobile).](https://gist.github.com/H3-GaminG/a39a7215b17ff1e5f377c0dbe21dd7d7)
+
 ## Commands
 
 Type these into the running CLI and press Enter:
